@@ -134,7 +134,3 @@ Ritossa, Bruno Vaccaro and Victoria Than Trong, which combined cell culture and 
 with simulation. This repository is my implementation of the simulation side. The
 analytic validation of the solver, the replicated experiments and the percolation
 analysis go beyond the original project.
-
-## Licence
-
-MIT. Jenaya Ali Desme.
